@@ -133,10 +133,10 @@
       ],
       "road_open": true
     },
-    "dgt:27051403": {
-      "fire": "Incendio forestal",
+    "infoca:name|iff vélez de benaudalla enviado un mensaje es": {
+      "fire": "IFF Vélez de Benaudalla Enviado un mensaje ES",
       "province": "Granada",
-      "municipality": "Vélez de Benaudalla",
+      "municipality": "Vélez de Benaudalla, Vélez de Benaudalla Enviado un mensaje ES",
       "road": "GR-5208",
       "road_details": [
         {
@@ -156,10 +156,10 @@
       "closure_type": "Total / no especificado",
       "detected_at": "02/01/2027 09:36",
       "fire_status": "Corte confirmado",
-      "infoca": "No identificado",
-      "infoca_matched": false,
+      "infoca": "Identificado",
+      "infoca_matched": true,
       "dgt": "Confirmado",
-      "incident_id": "dgt:27051403",
+      "incident_id": "infoca:name|iff vélez de benaudalla enviado un mensaje es",
       "datex_ids": [
         "31541577"
       ],
@@ -173,6 +173,6 @@
     }
   },
   "baseline_at": "2026-08-14T00:51:03.432344+02:00",
-  "last_run": "2027-01-02T09:58:19.180003+01:00",
+  "last_run": "2027-01-02T10:13:26.403503+01:00",
   "last_snapshot_at": "2026-08-14T07:18:04.648372+02:00"
 }
